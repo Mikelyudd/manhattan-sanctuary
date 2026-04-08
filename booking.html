@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#2c2c29",
+                    "secondary-fixed": "#ffdea5",
+                    "surface-container-high": "#ede8de",
+                    "surface-container-highest": "#e7e2d8",
+                    "secondary-fixed-dim": "#e9c176",
+                    "inverse-primary": "#b0cdbb",
+                    "inverse-surface": "#32302a",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#dedad0",
+                    "primary-container": "#2d4739",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#b0cdbb",
+                    "surface-variant": "#e7e2d8",
+                    "primary": "#173124",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#324c3e",
+                    "tertiary-container": "#42423f",
+                    "surface-bright": "#fef9ee",
+                    "on-surface": "#1d1c16",
+                    "tertiary-fixed": "#e5e2dd",
+                    "secondary-container": "#fed488",
+                    "on-background": "#1d1c16",
+                    "outline-variant": "#c2c8c2",
+                    "on-primary-container": "#98b5a3",
+                    "on-secondary-fixed": "#261900",
+                    "secondary": "#775a19",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#ccead6",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "background": "#fef9ee",
+                    "surface-tint": "#496455",
+                    "outline": "#727973",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "on-surface-variant": "#424844",
+                    "surface-container": "#f2ede3",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f8f3e9",
+                    "on-tertiary-container": "#b0aeaa",
+                    "on-primary-fixed": "#062014",
+                    "inverse-on-surface": "#f5f0e6",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#c9c6c2",
+                    "on-tertiary-fixed": "#1c1c19",
+                    "on-tertiary-fixed-variant": "#474743",
+                    "surface": "#fef9ee"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif SC"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .tonal-shift-bg-f8f3e9 { background-color: #f8f3e9; }
+        .glass-panel {
+            background: rgba(254, 249, 238, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body leading-relaxed">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fef9ee]/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-12 py-6 max-w-full mx-auto">
+<div class="text-2xl font-['Noto_Serif_SC'] font-black text-primary uppercase tracking-tighter">曼哈顿悦SPA</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-['Noto_Serif_SC'] text-lg tracking-wide text-on-surface/80 hover:text-secondary transition-colors duration-300" href="services.html">服务项目</a>
+<a class="font-['Noto_Serif_SC'] text-lg tracking-wide text-on-surface/80 hover:text-secondary transition-colors duration-300" href="about.html">关于我们</a>
+<a class="font-['Noto_Serif_SC'] text-lg tracking-wide text-on-surface/80 hover:text-secondary transition-colors duration-300" href="booking.html">会员专享</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-['Noto_Serif_SC'] text-lg hover:bg-primary/90 transition-all scale-95 duration-200">立即预约</button>
+</div>
+</nav>
+<!-- Hero / Header Section -->
+<header class="pt-40 pb-20 px-12">
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="text-secondary font-label font-extrabold tracking-[0.2em] text-xs uppercase mb-4 block">Reservation</span>
+<h1 class="text-5xl md:text-7xl font-headline font-black text-primary leading-tight">开启您的<br/>静谧愈合之旅</h1>
+</div>
+<div class="text-on-surface/60 font-body max-w-xs text-right">
+<p>在这个喧嚣的世界中，为您预留一段只属于身心的空白。预约您的下一次深度放松。</p>
+</div>
+</div>
+</header>
+<!-- Main Booking Journey -->
+<main class="max-w-6xl mx-auto px-12 pb-40">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Booking Form Canvas -->
+<div class="lg:col-span-8 space-y-20">
+<!-- Step 1: Service Selection -->
+<section id="step-1">
+<div class="flex items-center gap-4 mb-10">
+<span class="w-10 h-10 flex items-center justify-center rounded-full bg-secondary text-on-secondary font-bold">01</span>
+<h2 class="text-3xl font-headline font-bold text-primary">选择服务</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Service Card 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low transition-all hover:bg-surface-container-high cursor-pointer p-6">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-primary text-3xl">spa</span>
+<div class="text-right">
+<div class="text-secondary font-bold">¥ 880</div>
+<div class="text-xs text-on-surface/40">60分钟</div>
+</div>
+</div>
+<h3 class="text-xl font-headline font-bold text-primary mb-2">深度组织修复理疗</h3>
+<p class="text-sm text-on-surface/60 line-clamp-2">针对城市白领压力，深度缓解肌肉疲劳，通过专业手法释放长期积压的负荷。</p>
+<div class="absolute inset-0 border-2 border-transparent group-hover:border-secondary/20 rounded-xl transition-all"></div>
+</div>
+<!-- Service Card 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-lowest border border-secondary/20 transition-all hover:bg-surface-container-high cursor-pointer p-6 shadow-sm">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<div class="text-right">
+<div class="text-secondary font-bold">¥ 1,280</div>
+<div class="text-xs text-on-surface/40">90分钟</div>
+</div>
+</div>
+<h3 class="text-xl font-headline font-bold text-primary mb-2">沉浸式芳香精油疗法</h3>
+<p class="text-sm text-on-surface/60 line-clamp-2">精选喜马拉雅天然精油，结合温热石疗法，为您提供如云端般的感官洗礼。</p>
+<div class="absolute top-4 right-4">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 2: Therapist Selection -->
+<section id="step-2">
+<div class="flex items-center gap-4 mb-10">
+<span class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-highest text-primary font-bold">02</span>
+<h2 class="text-3xl font-headline font-bold text-primary">选择理疗师 <span class="text-sm font-body font-normal text-on-surface/40 ml-2">(可选)</span></h2>
+</div>
+<div class="flex gap-6 overflow-x-auto no-scrollbar pb-4">
+<!-- Therapist 1 -->
+<div class="flex-shrink-0 w-48 text-center group">
+<div class="relative w-48 h-64 rounded-xl overflow-hidden mb-4 grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="portrait of a professional female spa therapist with calm expression in a zen setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATUoKJiaKujucgNO5LTXR4aqeXhDA6AfAFq-q3nLCxgyAxLTbmPBFsxgvPWS96PCB9oqoqQ8HcEaBPW8FsNf3BGibRcohupcqz-G_TOHQqrA7fIadb7SC0e0ZmIB2AjuG9f2hsKaaKjQNRXQw8NzB-ltVCSm3l0xs-WzFjCTi30xaam72NPp0kgRpb37lZ-hscPdLFv8sKXKiZLGSez8mcBhPlB7xV6qNmZ6P4TF1Y3lJomhyrRg_EYSWLNolcFa-xAGV3nfBwPAmd"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+</div>
+<h4 class="font-headline font-bold text-primary">Elena Zhang</h4>
+<p class="text-xs text-on-surface/60 font-body uppercase tracking-widest">高级康复理疗师</p>
+</div>
+<!-- Therapist 2 -->
+<div class="flex-shrink-0 w-48 text-center group">
+<div class="relative w-48 h-64 rounded-xl overflow-hidden mb-4 grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="portrait of a calm professional male spa therapist in minimal uniform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtvVNF1iQ0NUczSH3ykt7JsOGOqBkDsi5qxKZXXJM-BlhQmVjyUBpVKWedBKof_Lo7c0IwJYKtanmT0Yz4pgCZeIrJLar3Ead24liPE_rkMTTfalSrAYx8U8XRYna9BGT58jdyl_XrcNpLTUKVKZjqA3Nh5oxPVJozvkEeN0puVo2Dd8ZAWG0kYDR15wFPPDPYcT91EM9ZFUDwsUgBgVF9HHzoa7Q7XrvbV7jHFrgY9OwnfpYp-b7Gw0DYDbgyC8FeA5iQzicKgV3m"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+</div>
+<h4 class="font-headline font-bold text-primary">Julian Wang</h4>
+<p class="text-xs text-on-surface/60 font-body uppercase tracking-widest">香薰疗法专家</p>
+</div>
+<!-- Therapist 3 (Any) -->
+<div class="flex-shrink-0 w-48 h-64 rounded-xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center cursor-pointer hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-4xl text-outline mb-2">person_search</span>
+<span class="text-sm font-bold text-on-surface/60">不指定理疗师</span>
+</div>
+</div>
+</section>
+<!-- Step 3: Date & Time -->
+<section id="step-3">
+<div class="flex items-center gap-4 mb-10">
+<span class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-highest text-primary font-bold">03</span>
+<h2 class="text-3xl font-headline font-bold text-primary">日期与时间</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Simple Calendar View -->
+<div class="bg-surface-container-low rounded-xl p-8">
+<div class="flex justify-between items-center mb-8">
+<h4 class="font-headline font-bold text-primary">2024年 10月</h4>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary">chevron_left</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary">chevron_right</span>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center text-xs font-bold text-on-surface/40 mb-4">
+<div>日</div><div>一</div><div>二</div><div>三</div><div>四</div><div>五</div><div>六</div>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center font-body text-sm">
+<div class="py-2 text-on-surface/20">29</div>
+<div class="py-2 text-on-surface/20">30</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">1</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">2</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">3</div>
+<div class="py-2 bg-secondary text-on-secondary rounded-lg font-bold shadow-md">4</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">5</div>
+<!-- Rest of the calendar simplified for UI -->
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">6</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">7</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">8</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">9</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">10</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">11</div>
+<div class="py-2 hover:bg-secondary/10 rounded-lg cursor-pointer transition-colors">12</div>
+</div>
+</div>
+<!-- Time Slots -->
+<div class="space-y-6">
+<h4 class="font-headline font-bold text-primary">可用时段</h4>
+<div class="grid grid-cols-2 gap-3">
+<div class="border border-outline-variant rounded-lg py-3 px-4 text-center cursor-pointer hover:border-secondary hover:bg-surface-container-lowest transition-all group">
+<span class="text-sm font-bold text-primary">10:00 - 11:30</span>
+</div>
+<div class="border border-outline-variant rounded-lg py-3 px-4 text-center cursor-pointer hover:border-secondary hover:bg-surface-container-lowest transition-all group">
+<span class="text-sm font-bold text-primary">13:30 - 15:00</span>
+</div>
+<div class="bg-primary text-on-primary rounded-lg py-3 px-4 text-center shadow-lg">
+<span class="text-sm font-bold">15:30 - 17:00</span>
+</div>
+<div class="border border-outline-variant rounded-lg py-3 px-4 text-center cursor-pointer hover:border-secondary hover:bg-surface-container-lowest transition-all group">
+<span class="text-sm font-bold text-primary">17:30 - 19:00</span>
+</div>
+<div class="border border-outline-variant/30 text-on-surface/20 rounded-lg py-3 px-4 text-center cursor-not-allowed">
+<span class="text-sm font-bold">19:30 - 21:00</span>
+</div>
+</div>
+<p class="text-xs text-on-surface/40 italic">* 所有时段均预留15分钟环境清洁与消杀时间。</p>
+</div>
+</div>
+</section>
+<!-- Step 4: Personal Info -->
+<section id="step-4">
+<div class="flex items-center gap-4 mb-10">
+<span class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-highest text-primary font-bold">04</span>
+<h2 class="text-3xl font-headline font-bold text-primary">个人信息</h2>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-secondary ml-1">姓名</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all rounded-lg p-4 font-body" placeholder="您的称呼" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-secondary ml-1">联系电话</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all rounded-lg p-4 font-body" placeholder="138 **** ****" type="tel"/>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-secondary ml-1">电子邮箱</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all rounded-lg p-4 font-body" placeholder="example@gmail.com" type="email"/>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-secondary ml-1">备注信息</label>
+<textarea class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all rounded-lg p-4 font-body" placeholder="如有过敏史或特殊偏好请告知我们" rows="3"></textarea>
+</div>
+</form>
+</section>
+</div>
+<!-- Booking Summary Sticky Sidebar -->
+<aside class="lg:col-span-4">
+<div class="sticky top-32 glass-panel border border-secondary/10 rounded-2xl p-8 space-y-8">
+<h3 class="text-xl font-headline font-bold text-primary border-b border-primary/5 pb-4">预约清单</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">spa</span>
+<div>
+<p class="text-xs font-bold text-on-surface/40 uppercase">服务</p>
+<p class="text-primary font-bold">沉浸式芳香精油疗法</p>
+<p class="text-sm text-on-surface/60">90分钟</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">calendar_today</span>
+<div>
+<p class="text-xs font-bold text-on-surface/40 uppercase">时间</p>
+<p class="text-primary font-bold">2024年10月4日</p>
+<p class="text-sm text-on-surface/60">15:30 - 17:00</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">person</span>
+<div>
+<p class="text-xs font-bold text-on-surface/40 uppercase">理疗师</p>
+<p class="text-primary font-bold">由系统自动推荐</p>
+</div>
+</div>
+</div>
+<div class="bg-primary/5 p-6 rounded-xl space-y-2">
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface/60">服务小计</span>
+<span class="text-primary font-bold">¥ 1,280</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface/60">税费/服务费</span>
+<span class="text-primary font-bold">¥ 0</span>
+</div>
+<div class="pt-4 mt-4 border-t border-primary/10 flex justify-between items-center">
+<span class="font-headline font-bold text-primary">最终金额</span>
+<span class="text-2xl font-headline font-black text-secondary">¥ 1,280</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-lg font-headline font-bold text-xl hover:bg-primary/95 transition-all shadow-xl shadow-primary/20">
+                        确认预约
+                    </button>
+<p class="text-[10px] text-center text-on-surface/40 leading-relaxed">
+                        点击确认即代表您已阅读并同意我们的<br/>
+<a class="underline" href="#">隐私政策</a> 与 <a class="underline" href="#">预约条款</a>
+</p>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f8f3e9] w-full py-20 px-12 border-t border-[#173124]/5">
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 items-start">
+<div class="col-span-1 md:col-span-2">
+<div class="text-xl font-['Noto_Serif_SC'] font-black text-primary mb-4 uppercase tracking-tighter">曼哈顿悦SPA</div>
+<p class="font-body text-sm leading-relaxed text-on-surface/70 max-w-sm">
+                    坐落于繁华中心的宁静一隅，为您提供融合东西方哲学的极致康养体验。每一寸时光，皆为治愈。
+                </p>
+</div>
+<div>
+<h5 class="font-headline font-bold text-primary mb-6">快捷链接</h5>
+<ul class="space-y-4 text-sm font-body text-on-surface/70">
+<li><a class="hover:text-secondary transition-all" href="#">隐私政策</a></li>
+<li><a class="hover:text-secondary transition-all" href="#">预约条款</a></li>
+<li><a class="hover:text-secondary transition-all" href="#">联系我们</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-headline font-bold text-primary mb-6">社交媒体</h5>
+<div class="flex gap-4">
+<span class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center hover:bg-secondary/20 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-primary text-xl">share</span>
+</span>
+<span class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center hover:bg-secondary/20 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-primary text-xl">camera_alt</span>
+</span>
+<span class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center hover:bg-secondary/20 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-primary text-xl">public</span>
+</span>
+</div>
+</div>
+</div>
+<div class="max-w-6xl mx-auto mt-20 pt-8 border-t border-primary/5 text-center">
+<p class="font-body text-sm text-on-surface/50 font-['Manrope']">© 2024 Manhattan Sanctuary. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

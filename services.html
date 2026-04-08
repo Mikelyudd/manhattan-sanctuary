@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#2c2c29",
+                      "secondary-fixed": "#ffdea5",
+                      "surface-container-high": "#ede8de",
+                      "surface-container-highest": "#e7e2d8",
+                      "secondary-fixed-dim": "#e9c176",
+                      "inverse-primary": "#b0cdbb",
+                      "inverse-surface": "#32302a",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#dedad0",
+                      "primary-container": "#2d4739",
+                      "on-primary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "primary-fixed-dim": "#b0cdbb",
+                      "surface-variant": "#e7e2d8",
+                      "primary": "#173124",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed-variant": "#324c3e",
+                      "tertiary-container": "#42423f",
+                      "surface-bright": "#fef9ee",
+                      "on-surface": "#1d1c16",
+                      "tertiary-fixed": "#e5e2dd",
+                      "secondary-container": "#fed488",
+                      "on-background": "#1d1c16",
+                      "outline-variant": "#c2c8c2",
+                      "on-primary-container": "#98b5a3",
+                      "on-secondary-fixed": "#261900",
+                      "secondary": "#775a19",
+                      "error": "#ba1a1a",
+                      "primary-fixed": "#ccead6",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#785a1a",
+                      "background": "#fef9ee",
+                      "surface-tint": "#496455",
+                      "outline": "#727973",
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "on-surface-variant": "#424844",
+                      "surface-container": "#f2ede3",
+                      "on-secondary": "#ffffff",
+                      "surface-container-low": "#f8f3e9",
+                      "on-tertiary-container": "#b0aeaa",
+                      "on-primary-fixed": "#062014",
+                      "inverse-on-surface": "#f5f0e6",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#c9c6c2",
+                      "on-tertiary-fixed": "#1c1c19",
+                      "on-tertiary-fixed-variant": "#474743",
+                      "surface": "#fef9ee"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif SC"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .noto-serif { font-family: 'Noto Serif SC', serif; }
+        .manrope { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface manrope selection:bg-secondary-container">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fef9ee]/80 backdrop-blur-md flex justify-between items-center px-12 py-6 max-w-full mx-auto">
+<div class="text-2xl font-serif text-[#173124] uppercase tracking-tighter noto-serif font-bold">曼哈顿悦SPA</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-['Noto_Serif_SC'] text-lg tracking-wide text-[#775a19] border-b-2 border-[#775a19] pb-1 hover:text-[#775a19] transition-colors duration-300" href="services.html">服务项目</a>
+<a class="font-['Noto_Serif_SC'] text-lg tracking-wide text-[#173124] opacity-80 hover:text-[#775a19] transition-colors duration-300" href="about.html">关于我们</a>
+<a class="font-['Noto_Serif_SC'] text-lg tracking-wide text-[#173124] opacity-80 hover:text-[#775a19] transition-colors duration-300" href="booking.html">会员专享</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label text-sm tracking-widest hover:bg-primary-container transition-all active:scale-95 duration-200">立即预约</button>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-[614px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0">
+<img alt="Spa atmosphere" class="w-full h-full object-cover" data-alt="Close-up of smooth river stones and a single white orchid on a bamboo mat with soft, atmospheric lighting and steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCllnc7CcvdTvxyVfQxa2wW3jeKWloPSymSMT_ZA7iSaTtIF8U_isZZ_MvY1KfZZpl6f4d-r1rM4cLHMx9ea4ZX7XEndkHo_tvhhQRIfBh0Tfmx82d2MbGDNtbcF77HpiCsw8gQlrkDIf8-gBy3uuBDmRRp4LJCPGH72nhx0r8_21EBwGcnBoJPuz78pbfg_bMM1TLh74mg-mTkSpxtevgdUYpCt-K5gU_CeA0IQp_h3f8J_-PJqXjGogxGnvKHxUrZBwR7Re7LR2T"/>
+<div class="absolute inset-0 bg-primary/20 backdrop-brightness-75"></div>
+</div>
+<div class="relative text-center z-10 px-6">
+<span class="text-secondary tracking-[0.3em] text-xs uppercase mb-4 block manrope font-bold">The Art of Relaxation</span>
+<h1 class="text-5xl md:text-7xl noto-serif text-surface-bright font-bold mb-6">服务项目</h1>
+<p class="text-surface-bright/90 max-w-2xl mx-auto noto-serif text-lg leading-relaxed">在曼哈顿的繁华核心，寻找属于您的静谧时刻。我们融合传统智慧与现代科技，为您打造全方位的疗愈体验。</p>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-24">
+<!-- Category: Massage Therapy -->
+<section class="mb-32">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-xl">
+<span class="text-secondary font-bold tracking-widest text-sm uppercase">Revitalize</span>
+<h2 class="text-4xl noto-serif text-primary mt-2">按摩理疗</h2>
+<div class="h-1 w-20 bg-secondary mt-4"></div>
+<p class="text-on-surface-variant mt-6 manrope">通过精湛的经络按压与舒缓技法，释放身体积压的压力，重焕生命活力。</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-surface-container-low rounded-xl p-8 hover:bg-surface-container transition-all duration-500 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="spa">spa</span>
+<span class="text-secondary manrope font-bold">$160+</span>
+</div>
+<h3 class="text-2xl noto-serif text-primary mb-3">瑞典式舒缓按摩</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">传统的长推抚摩技术，促进血液循环，深度放松肌肉神经。</p>
+</div>
+<div class="flex items-center justify-between border-t border-outline-variant/20 pt-6">
+<span class="text-xs text-on-surface-variant uppercase tracking-widest manrope">60 / 90 分钟</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-low rounded-xl p-8 hover:bg-surface-container transition-all duration-500 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="fitness_center">fitness_center</span>
+<span class="text-secondary manrope font-bold">$185+</span>
+</div>
+<h3 class="text-2xl noto-serif text-primary mb-3">深层组织修复</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">针对慢性紧绷区域进行深度按压，有效缓解肌肉酸痛与疲劳。</p>
+</div>
+<div class="flex items-center justify-between border-t border-outline-variant/20 pt-6">
+<span class="text-xs text-on-surface-variant uppercase tracking-widest manrope">60 / 90 分钟</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-low rounded-xl p-8 hover:bg-surface-container transition-all duration-500 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="tsunami">tsunami</span>
+<span class="text-secondary manrope font-bold">$210+</span>
+</div>
+<h3 class="text-2xl noto-serif text-primary mb-3">玄武热石疗愈</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">利用火山岩的热量渗透深层组织，平衡体内能量流动。</p>
+</div>
+<div class="flex items-center justify-between border-t border-outline-variant/20 pt-6">
+<span class="text-xs text-on-surface-variant uppercase tracking-widest manrope">90 分钟</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Zen Break Image -->
+<section class="mb-32 overflow-hidden rounded-xl">
+<div class="relative h-96 group">
+<img alt="Zen interior" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Interior of a luxury spa with warm wood accents, soft glowing lanterns, and a floor-to-ceiling window overlooking a peaceful garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf9BjstvAHKfCpfSwRpjNd2d1CZ3KF2f8catFwHu_p_a-yglM8UgPS-vTiOysLHbuRKe-BkhRg8erUMbaukKekPX37nbhVtIW8veJoT-CC_oYvWOMNt8y0S-xGdgrpC3H9ywKGz7slGDePon5qY8UagYu6-tuTG-x0yXhvefGCrck62eJKcQDklAGpneCUbG7mba8ueObZr2DE7dhSzBqvmZ1tRV47B7lFWNEU86dl2B3cHUxRjyQ1hJf8yfUQjaofr42f_ogWrm8q"/>
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<div class="p-12 bg-surface-bright/90 backdrop-blur-md rounded-xl max-w-lg text-center mx-4">
+<p class="noto-serif text-xl italic text-primary">"在这里，时间不再急促，灵魂终得休憩。"</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Facial Care -->
+<section class="mb-32">
+<div class="flex flex-col items-center mb-16 text-center">
+<span class="text-secondary font-bold tracking-widest text-sm uppercase">Luminous</span>
+<h2 class="text-4xl noto-serif text-primary mt-2">面部护理</h2>
+<div class="h-1 w-20 bg-secondary mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Service 1 -->
+<div class="flex flex-col">
+<img alt="Facial" class="w-full aspect-square object-cover rounded-xl mb-6 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Minimalist scene of high-end skincare products on a clean marble surface with a sprig of fresh eucalyptus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzpNAU5CoQbzGsTjUWvb5i5w1cybNj6Ja4_r-OEZky9el7UcOZYaCZ7_3iw8oumuqjrrEaYhhyJY6bKRnJTHxScGGQk3kb2qxrJFE965EqdMlY-XmRY-Hcnvx3eMHZO135GBDUDeGyv7LM8hVX5hlR9bYy4kaieKnwwWM08W1_PqG3fSbRfCDfVgDQ9MAU8ALO_femSsMoRxXk-5LZH_dtco6Y39Dd_nkywRFIgQQfBz9aPjwX_3w-jb9BYaOny8isEfgLJFdnY--F"/>
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-xl noto-serif text-primary">HydraFacial 水盈动力</h3>
+<span class="text-secondary manrope font-bold">$225</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-4">通过三步骤专利技术，深层净化毛孔并注入高浓度营养精华。</p>
+<span class="text-[10px] manrope tracking-widest text-on-surface-variant uppercase">60 分钟 / 全肤质适用</span>
+</div>
+<!-- Service 2 -->
+<div class="flex flex-col">
+<img alt="Aging care" class="w-full aspect-square object-cover rounded-xl mb-6 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Extreme close-up of clear, high-viscosity serum being applied to youthful skin with professional precision" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPYd-4TOpygy-PHw79MoMcD_nGnjf78isfLP517L6Jc5dflNvo4G2uvGz2yCjSQkDu-TwXRoTxdyHVWl4S9Y8MCpetPEegtSmZbB3fjLAdoXlp6d6C1be-Rkyn3SunxTVMsYmwb6Pbpnz1oIoL5PSQdMAzCtBfSbb5qXy3Q7OhfbLwGiXU3vEsxc_shDnOMt8ZH6UddsQHBit5Idt3Z3SEYPtagToPty65BQW7NUGRofNVkAEYcKgHEQalFuKkAiidETl8Oih3tPpK"/>
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-xl noto-serif text-primary">时光逆龄护理</h3>
+<span class="text-secondary manrope font-bold">$280</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-4">结合多肽抗衰技术与提拉手法，显著淡化细纹，重塑面部轮廓。</p>
+<span class="text-[10px] manrope tracking-widest text-on-surface-variant uppercase">90 分钟 / 紧致提拉</span>
+</div>
+<!-- Service 3 -->
+<div class="flex flex-col">
+<img alt="Glow ritual" class="w-full aspect-square object-cover rounded-xl mb-6 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Artistic composition of a white jasmine flower resting on a pool of clear water with gentle ripples" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeCljeAukwTUfazfXggz6grV-QBsyWotQ46ioy_iGFjmoUgL47Qk6NrXrspdFrrI_K3bNl90v_TLs4YACltCeRpKAdML_BM7-GsW462xDogmZZByJrgmg2NORjVZkwAaBQJLRtyFPd9mMKygNPhsNMVAGacq8ZaxR9MsyfaQIDp7QPN1BpZ1w5UpPN9-QXGpmz3a4CA7clfOcRb_zCB6rhvvjixSaHnGrICxUAAM2ooNWRsh0Xb_9L2V_6qg6lmkW_Qmg0Gaka20by"/>
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-xl noto-serif text-primary">Glow Ritual 焕彩仪式</h3>
+<span class="text-secondary manrope font-bold">$195</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-4">天然植萃与维C导入，击退暗沉，让肌肤焕发自然光采。</p>
+<span class="text-[10px] manrope tracking-widest text-on-surface-variant uppercase">60 分钟 / 提亮肤色</span>
+</div>
+</div>
+</section>
+<!-- Category: Spa Packages -->
+<section class="mb-12">
+<div class="bg-surface-container p-12 md:p-20 rounded-[2rem] relative overflow-hidden">
+<div class="absolute top-0 right-0 p-12 opacity-10">
+<span class="material-symbols-outlined text-[10rem]" data-icon="nature">nature</span>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<span class="text-secondary font-bold tracking-widest text-sm uppercase">Curated Experiences</span>
+<h2 class="text-4xl noto-serif text-primary mt-2">水疗套餐</h2>
+<div class="h-1 w-20 bg-secondary mt-4 mb-8"></div>
+<p class="text-on-surface-variant mb-12 max-w-md manrope">为您精心定制的组合疗程，提供更加深层且持久的身心放松方案。</p>
+<div class="space-y-8">
+<div class="flex gap-6 group">
+<div class="text-secondary noto-serif text-3xl font-bold">01</div>
+<div>
+<h4 class="text-xl noto-serif text-primary mb-2">Half Day Retreat / 半日禅意静修</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">包含 90分钟全身按摩 + 60分钟面部护理 + 30分钟香薰足浴。提供定制茶歇。</p>
+<div class="mt-4 flex items-center gap-4">
+<span class="text-secondary manrope font-bold">$395</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">3 小时 体验</span>
+</div>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="text-secondary noto-serif text-3xl font-bold">02</div>
+<div>
+<h4 class="text-xl noto-serif text-primary mb-2">Couple's Escape / 意中人双人逃离</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">在私人套间内享受双人舒缓按摩，配有玫瑰花瓣浴及香槟，共度浪漫时光。</p>
+<div class="mt-4 flex items-center gap-4">
+<span class="text-secondary manrope font-bold">$520 / 两人</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">2 小时 体验</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<img alt="Luxury spa" class="w-full h-full object-cover rounded-2xl shadow-2xl" data-alt="Top view of a luxury spa bath with herbal infusions, scattered white petals, and steam rising in a serene environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJcqQ5qbLt8oMzTh8Cu_4hG3wO_p1sBdsLcs1xdcPKk1xu8tqaBRARp2R2iXJm-o4njJnzDv57mO7ILpidju2_U72Pm4viWOFUaU-CPP49xQqyHnJoeGUy4T9Jr_aozAB9JWeJiPIq37-7uCBkHJyzy2iN-E-pHh-QWfc285PvTHyj2t3vr4UPBaU47IsGSMmy-0fxPDnOdv7PlR53Ksvee0rG86sOTfV7vsKSeralVv9Ss1nswSjtTnaSxYujuyB_-3idImk78-Sb"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f8f3e9] dark:bg-[#11241a] w-full py-20 px-12 border-t border-[#173124]/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 items-start max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-serif text-[#173124] mb-4 noto-serif font-bold">曼哈顿悦SPA</div>
+<p class="text-[#173124]/70 font-['Manrope'] text-sm leading-relaxed">纽约曼哈顿顶层私人避风港，为您提供极致尊贵的疗愈时光。</p>
+</div>
+<div>
+<h4 class="text-primary font-bold mb-6 manrope text-xs uppercase tracking-widest">服务</h4>
+<ul class="space-y-4 text-sm text-[#173124]/70 manrope">
+<li><a class="hover:text-[#775a19] transition-all" href="#">按摩理疗</a></li>
+<li><a class="hover:text-[#775a19] transition-all" href="#">面部护理</a></li>
+<li><a class="hover:text-[#775a19] transition-all" href="#">水疗套餐</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-bold mb-6 manrope text-xs uppercase tracking-widest">帮助</h4>
+<ul class="space-y-4 text-sm text-[#173124]/70 manrope">
+<li><a class="hover:text-[#775a19] transition-all" href="#">隐私政策</a></li>
+<li><a class="hover:text-[#775a19] transition-all" href="#">预约条款</a></li>
+<li><a class="hover:text-[#775a19] transition-all" href="#">联系我们</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-bold mb-6 manrope text-xs uppercase tracking-widest">联系方式</h4>
+<p class="text-sm text-[#173124]/70 manrope leading-relaxed">
+                    Park Avenue, Manhattan, NY<br/>
+                    +1 (212) 555-8888<br/>
+                    info@manhattan-sanctuary.com
+                </p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-[#173124]/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-[#173124]/50 text-xs manrope">© 2024 Manhattan Sanctuary. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-primary/40 cursor-pointer hover:text-secondary transition-colors" data-icon="brand_awareness">brand_awareness</span>
+<span class="material-symbols-outlined text-primary/40 cursor-pointer hover:text-secondary transition-colors" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>

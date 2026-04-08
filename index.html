@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>曼哈顿悦SPA | Manhattan Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&amp;family=Manrope:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#2c2c29",
+                        "secondary-fixed": "#ffdea5",
+                        "surface-container-high": "#ede8de",
+                        "surface-container-highest": "#e7e2d8",
+                        "secondary-fixed-dim": "#e9c176",
+                        "inverse-primary": "#b0cdbb",
+                        "inverse-surface": "#32302a",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dedad0",
+                        "primary-container": "#2d4739",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#b0cdbb",
+                        "surface-variant": "#e7e2d8",
+                        "primary": "#173124",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#324c3e",
+                        "tertiary-container": "#42423f",
+                        "surface-bright": "#fef9ee",
+                        "on-surface": "#1d1c16",
+                        "tertiary-fixed": "#e5e2dd",
+                        "secondary-container": "#fed488",
+                        "on-background": "#1d1c16",
+                        "outline-variant": "#c2c8c2",
+                        "on-primary-container": "#98b5a3",
+                        "on-secondary-fixed": "#261900",
+                        "secondary": "#775a19",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ccead6",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#785a1a",
+                        "background": "#fef9ee",
+                        "surface-tint": "#496455",
+                        "outline": "#727973",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-surface-variant": "#424844",
+                        "surface-container": "#f2ede3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f8f3e9",
+                        "on-tertiary-container": "#b0aeaa",
+                        "on-primary-fixed": "#062014",
+                        "inverse-on-surface": "#f5f0e6",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#c9c6c2",
+                        "on-tertiary-fixed": "#1c1c19",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "surface": "#fef9ee"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif SC"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3 { font-family: 'Noto Serif SC', serif; }
+        .tonal-shift-bg-f8f3e9 { background-color: #f8f3e9; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fef9ee]/80 dark:bg-[#173124]/90 backdrop-blur-md flex justify-between items-center px-6 md:px-12 py-6 max-w-full mx-auto font-['Noto_Serif_SC'] text-lg tracking-wide">
+<div class="text-2xl font-serif text-[#173124] dark:text-[#fef9ee] uppercase tracking-tighter">曼哈顿悦SPA</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#173124] dark:text-[#fef9ee] opacity-80 hover:text-[#775a19] transition-colors duration-300" href="services.html">服务项目</a>
+<a class="text-[#173124] dark:text-[#fef9ee] opacity-80 hover:text-[#775a19] transition-colors duration-300" href="about.html">关于我们</a>
+<a class="text-[#173124] dark:text-[#fef9ee] opacity-80 hover:text-[#775a19] transition-colors duration-300" href="booking.html">会员专享</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2.5 rounded-lg font-label text-sm uppercase tracking-widest hover:bg-primary-container transition-all scale-95 active:scale-90 duration-200">
+            立即预约
+        </button>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury spa room NYC" class="w-full h-full object-cover" data-alt="Luxurious dark wood spa treatment room at dusk, large floor-to-ceiling windows showing the glowing Manhattan skyline, warm dim ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnbMwntt9Ropq3mrNQ2Qp3sPf1ZCEBu4rUaSWGnvacvC07XNbePk32nk0rHl4YAUKdi_ydUpsnX9spY5VJN8eXByYeVshuItYu-FI5RoKmVAmw-D25sr9XLr14UaQk0FuqRZjgDQIF05WJDMKaY_LgR_2hYx6Qs5NLeZ1BIAbnjWlDeazu7VUIKz3NNSFIXvcrcUgOg1Croz8-jlWSmV0iE2CilvwIWlnUvd0cBRlKyGlEZRKCQ-AB_oCu5Dgu3BKDFslFt91JxsYU"/>
+<div class="absolute inset-0 bg-primary/30 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 container mx-auto px-6 md:px-12">
+<div class="max-w-3xl">
+<span class="inline-block text-secondary font-label tracking-[0.3em] uppercase mb-6 text-sm">Urban Sanctuary</span>
+<h1 class="text-5xl md:text-7xl lg:text-8xl mb-8 leading-[1.1] text-white">
+                    纽约市中心的<br/><span class="italic text-secondary-fixed">宁静绿洲</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-light mb-12 max-w-xl leading-relaxed">
+                    在曼哈顿的繁华中寻找内心的宁静。重新定义都市生活中的治愈时刻。
+                </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-lg font-label text-md tracking-wider hover:bg-primary-container transition-all flex items-center justify-center gap-2">
+                        开启您的放松之旅
+                        <span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section (Asymmetric Layout) -->
+<section class="py-32 px-6 md:px-12 bg-surface">
+<div class="container mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img alt="Zen Stones" class="w-full h-full object-cover" data-alt="Close-up of smooth dark river stones stacked delicately in shallow clear water, soft ripples on the surface, serene natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR_y3VnQwsU5Nhsgoujzs-UvNCi-8TeqIggCcLBYP_D4KIX-0Z_th3IO-kxfRJSA6TFFYGer3HQ1xSLbAm6soCivde7j2F8Uu-25zf9TNYgcVVglZC7FvoW1iEwoWvTt0YxBqr8RHWalNpEwt-zVdA_nCnqmN2K8jyGWBFzvn-_eF1CA7VZyIXyZY18FYKhYXX4l4nNx4uvxVng6k_cU6sj8hBg3hX1_Iu6sXLxE4GyNfeivUn_0hKv67fxJywpp_Swec7cQPSN3Kc"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-surface-container-high rounded-xl -z-10"></div>
+</div>
+<div class="lg:col-span-7 lg:pl-12">
+<h2 class="text-secondary font-label tracking-widest uppercase mb-4 text-sm">Philosophy</h2>
+<h3 class="text-4xl md:text-5xl mb-8 leading-tight">我们的理念</h3>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8 font-light">
+                    我们相信，真正的美丽源于内心的平衡。在曼哈顿这个永不停歇的城市中，我们创造了一个物理与精神的空隙。我们的每一次护理都不只是感官的享受，更是对灵魂的悉心呵护。
+                </p>
+<div class="grid grid-cols-2 gap-8 pt-8 border-t border-outline-variant/30">
+<div>
+<h4 class="text-primary font-bold mb-2">纯净源泉</h4>
+<p class="text-sm text-on-surface-variant">选用全球顶尖有机萃取精华，尊重自然律动。</p>
+</div>
+<div>
+<h4 class="text-primary font-bold mb-2">极静体验</h4>
+<p class="text-sm text-on-surface-variant">隔离都市噪音，提供多维度的感官沉浸环境。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Services (Bento Grid Style) -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-low">
+<div class="container mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="text-secondary font-label tracking-widest uppercase mb-4 text-sm">Experience</h2>
+<h3 class="text-4xl md:text-5xl">推荐服务</h3>
+</div>
+<a class="text-primary border-b border-primary pb-1 font-label hover:text-secondary hover:border-secondary transition-all" href="#">查看全部护理项目</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="group bg-surface rounded-xl overflow-hidden hover:translate-y-[-8px] transition-all duration-500">
+<div class="h-80 overflow-hidden">
+<img alt="Signature Massage" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Calm spa atmosphere with aromatic oils and towels on a massage table, warm candle light in background, organic luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUZLUzwZ9_vwkb8u1lX6QcS6pi8lk1vCDkgT1izvN7PUVyoL8VYx6NixfiLKOXYIK5EhpitqdZ4t-UhXIoo0d-l_UBuVH1aAxosgBk-jGZm68QF0Y-nbhMr-H0PkFUvmN4ZRUOtAdLwxQ5IWYT_ga0lrkjU4NkucQjEUMcrRtqzz5YwrJ14GeHOlZ9h2pceGHuZmhNZMJ9O6t3mqabLgAVNXuD4KGkAIrlXhal2jYgzyk_dqMDqqQyUfUbcWkkpI4rO_V_M2vcSk7_"/>
+</div>
+<div class="p-8">
+<h4 class="text-2xl mb-3">经典签名按摩</h4>
+<p class="text-on-surface-variant font-light mb-6 text-sm leading-relaxed">
+                            融合东方经络与西方芳疗技术，深度释放长途飞行或高强度工作的肌肉压力。
+                        </p>
+<div class="flex justify-between items-center text-primary font-semibold">
+<span>90 MIN</span>
+<span class="text-secondary">$280</span>
+</div>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group bg-surface rounded-xl overflow-hidden hover:translate-y-[-8px] transition-all duration-500">
+<div class="h-80 overflow-hidden">
+<img alt="Organic Facial" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Macro photo of natural skincare cream and flower petals on a white surface, minimalist and clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGz9YKDwYd7xCcjDOiaVK1FcPwgGfuQWwj8M4tilFnIuDwdvpiyXZP3OLNFkjHJJzfHGgQCfa1Afm38r0hhZH0zJuTn0ydizz8ldUbSf1GF_6iV2vEG45GPt_kmAZqwiCUPlxARS8MMSJ4g46keJcm-NTMvjNILPeuQ5c5U9_penx46_0N7_j_DZKDHHUDDAgs8QZPYKL-sTdxlWoDOpeP979Z3AtcwLfRYHvyZ-Ht7GD86wHDGIXY3fTT0a57mo98N9Ln65KstLAE"/>
+</div>
+<div class="p-8">
+<h4 class="text-2xl mb-3">有机亮泽面部护理</h4>
+<p class="text-on-surface-variant font-light mb-6 text-sm leading-relaxed">
+                            采用瑞士原装进口高浓度植萃精华，针对性解决都市皮肤暗沉与干燥问题。
+                        </p>
+<div class="flex justify-between items-center text-primary font-semibold">
+<span>60 MIN</span>
+<span class="text-secondary">$220</span>
+</div>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group bg-surface rounded-xl overflow-hidden hover:translate-y-[-8px] transition-all duration-500">
+<div class="h-80 overflow-hidden">
+<img alt="Sound Healing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Brass singing bowls on a soft yoga mat in a sunlit studio, peaceful spiritual atmosphere, shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-BKre5Pv9FwnLtfJ_Na7Day-gyib2hL3JLKxf6uNK8qIniCdezcWqX8TNvOGTtIrZwCAxj4JzQs2Vpjg2d67Iahf22aPPODwxTXUQtNqWJJFIXAzBveYNT4K2Cok0EP23_OAqNQXqhtTO1d_-tdIcJ0wKWgfqOcqGR2MoqFwy1LiL78jEg4Qk3NYtwduNL6QkulG248jCy31k7rK2GXgWM7ZWRvZqs-LsYvdd80lF2ziVYoT6PVcQEquSFXf2NQ6nek6P_E8_LDov"/>
+</div>
+<div class="p-8">
+<h4 class="text-2xl mb-3">沉浸式音疗冥想</h4>
+<p class="text-on-surface-variant font-light mb-6 text-sm leading-relaxed">
+                            利用颂钵与疗愈乐器的共振频率，引导您的意识进入深度睡眠般的极致放松态。
+                        </p>
+<div class="flex justify-between items-center text-primary font-semibold">
+<span>45 MIN</span>
+<span class="text-secondary">$150</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-32 bg-primary text-on-primary">
+<div class="container mx-auto px-6 md:px-12 text-center max-w-4xl">
+<span class="material-symbols-outlined text-secondary text-5xl mb-8">format_quote</span>
+<div class="space-y-12">
+<blockquote class="text-3xl md:text-4xl font-headline italic leading-relaxed">
+                    “在这座从不睡觉的城市，曼哈顿悦SPA是我唯一的避风港。每一次步入这里，世界的喧嚣便瞬间消失。”
+                </blockquote>
+<div class="flex flex-col items-center">
+<div class="w-16 h-px bg-secondary mb-4"></div>
+<cite class="not-italic font-label uppercase tracking-widest text-on-primary-container text-sm">
+                        Catherine Chen — 时尚杂志编辑
+                    </cite>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="relative py-40 px-6 md:px-12 overflow-hidden">
+<div class="absolute inset-0 -z-10">
+<img alt="Spa atmosphere" class="w-full h-full object-cover opacity-20 grayscale" data-alt="Ethereal abstract background of soft flowing water and smoke, tranquil neutral tones, minimalist peaceful texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB3V0axZVNKKVUXyQb9MvvvG5umEGjcnADeCe_LAn-9mPCuIACRhLEfL_42f_fQm3Gn433vOrC_sl5c7g9A54sMu_L7D4SSGVR8OwAwWIQLPxBeLsqQzYXeVV8SH1pHa_tV77xd3Md3TOuprsM17Hdb1QzQRv2XblonrjfMpHQbzll-MJT-Lc4WhkM0WnQZ-uus8yrs0MWazEMUiCbDUlwRwS65eaN-0avy4atwaMFfK3ENxMDI9MrT-WCJL3rrvqUtH3vxFCRBn7y"/>
+</div>
+<div class="container mx-auto text-center max-w-3xl">
+<h2 class="text-4xl md:text-6xl mb-10 leading-tight">准备好迎接<br/>焕然一新的自己了吗？</h2>
+<p class="text-lg text-on-surface-variant mb-12 font-light">
+                名额有限，请提前预约您的私人疗愈时光。我们期待在喧嚣的曼哈顿，为您守候一份静谧。
+            </p>
+<button class="bg-secondary text-white px-12 py-5 rounded-lg font-label text-md uppercase tracking-[0.2em] shadow-xl hover:shadow-secondary/20 transition-all active:scale-95">
+                开启您的放松之旅
+            </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#f8f3e9] dark:bg-[#11241a] w-full py-20 px-12 border-t border-[#173124]/5">
+<div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 items-start font-['Manrope'] text-sm leading-relaxed">
+<div class="md:col-span-1">
+<div class="text-xl font-serif text-[#173124] dark:text-[#fef9ee] mb-4">曼哈顿悦SPA</div>
+<p class="text-[#173124]/70 dark:text-[#fef9ee]/70 max-w-xs">
+                    专注于提供高品质、私人订制的都市疗愈方案。每一处细节，皆为静谧而生。
+                </p>
+</div>
+<div>
+<h5 class="text-primary font-bold mb-6 uppercase tracking-widest text-xs">探索</h5>
+<ul class="space-y-4">
+<li><a class="text-[#173124]/70 dark:text-[#fef9ee]/70 hover:text-[#775a19] transition-all" href="#">所有疗程</a></li>
+<li><a class="text-[#173124]/70 dark:text-[#fef9ee]/70 hover:text-[#775a19] transition-all" href="#">护理产品</a></li>
+<li><a class="text-[#173124]/70 dark:text-[#fef9ee]/70 hover:text-[#775a19] transition-all" href="#">礼品卡</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-primary font-bold mb-6 uppercase tracking-widest text-xs">联系与法律</h5>
+<ul class="space-y-4">
+<li><a class="text-[#173124]/70 dark:text-[#fef9ee]/70 hover:text-[#775a19] transition-all" href="#">隐私政策</a></li>
+<li><a class="text-[#173124]/70 dark:text-[#fef9ee]/70 hover:text-[#775a19] transition-all" href="#">预约条款</a></li>
+<li><a class="text-[#173124]/70 dark:text-[#fef9ee]/70 hover:text-[#775a19] transition-all text-[#775a19]" href="#">联系我们</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-primary font-bold mb-6 uppercase tracking-widest text-xs">订阅灵感</h5>
+<p class="text-xs text-on-surface-variant mb-4">订阅我们的通讯，获取最新的静谧生活方式指引。</p>
+<div class="flex border-b border-primary/20 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full" placeholder="您的邮箱地址" type="email"/>
+<button class="material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="container mx-auto mt-20 pt-8 border-t border-primary/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="text-[#173124]/70 dark:text-[#fef9ee]/70 text-xs italic">© 2024 Manhattan Sanctuary. All rights reserved.</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-lg opacity-40">share</span>
+<span class="material-symbols-outlined text-lg opacity-40">public</span>
+<span class="material-symbols-outlined text-lg opacity-40">spa</span>
+</div>
+</div>
+</footer>
+</body></html>
